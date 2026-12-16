@@ -1,0 +1,78 @@
+*
+*
+G04 build number: 000001 generated Gerber (RS-274-X) file*
+G04 PC Version=2.1*
+*
+%IN "LINEFO_power_n_control_"*%
+*
+%MOIN*%
+*
+%FSLAX35Y35*%
+*
+*
+*
+*
+G04 PC Standard Apertures*
+*
+*
+G04 Thermal Relief Aperture macro.*
+%AMTER*
+1,1,$1,0,0*
+1,0,$1-$2,0,0*
+21,0,$3,$4,0,0,45*
+21,0,$3,$4,0,0,135*
+%
+*
+*
+G04 Annular Aperture macro.*
+%AMANN*
+1,1,$1,0,0*
+1,0,$2,0,0*
+%
+*
+*
+G04 Odd Aperture macro.*
+%AMODD*
+1,1,$1,0,0*
+1,0,$1-0.005,0,0*
+%
+*
+*
+G04 PC Custom Aperture Macros*
+*
+*
+*
+*
+*
+*
+G04 PC Aperture Table*
+*
+%ADD038C,0.001*%
+%ADD098C,0.01181*%
+*
+*
+*
+*
+G04 PC Circuitry*
+G04 Layer Name LINEFO_power_n_control_ - circuitry*
+%LPD*%
+*
+*
+G04 PC Custom Flashes*
+G04 Layer Name LINEFO_power_n_control_ - flashes*
+%LPD*%
+*
+*
+G04 PC Circuitry*
+G04 Layer Name LINEFO_power_n_control_ - circuitry*
+%LPD*%
+*
+G54D38*
+G54D98*
+G01X1791004Y1208504D02*
+Y3108504D01*
+X1963504*
+Y1208504*
+X1791004*
+X0Y0D02*
+M02*
